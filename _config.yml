@@ -14,7 +14,6 @@ masthead_title: "Diego Maximiliano Macall"
 breadcrumbs: false
 search: false
 
-
 author:
   name: "Diego M. Macall"
   avatar: "/Diego Macall/profilepic.jpg"
@@ -33,6 +32,9 @@ author:
     - label: "DS Portfolio"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/diegomacall"
+    - label: "Hugging Face"
+      icon: "icon-huggingface"
+      url: "https://huggingface.co/YOUR_USERNAME"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/diego-macall"
@@ -45,7 +47,6 @@ author:
     - label: "la Caixa"
       icon: "icon-caixa"
       url: "https://becarios.fundacionlacaixa.org/ca/diego-macall--B005568"
-
 
 plugins:
   - jekyll-include-cache
