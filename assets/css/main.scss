@@ -5,30 +5,109 @@
 @import "minimal-mistakes/skins/air";
 @import "minimal-mistakes";
 
+
+
+/* =========================================
+   Metallic Ruby Scrollbar
+   ========================================= */
+
 ::-webkit-scrollbar {
     width: 15px;
+    height: 15px;
 }
 
 ::-webkit-scrollbar-track {
-    background: #145214;
-}
-
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(45deg,
-            #ff6a00 0 25%,
-            #ff8c00 25% 50%,
-            #ffb347 50% 75%,
-            #ff7518 75% 100%);
+    background: #103b20 !important;
     border-radius: 10px;
 }
 
-::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(45deg,
-            #ffffff 0 25%,
-            #ff0000 25% 50%,
-            #ffffff 50% 75%,
-            #ff0000 75% 100%);
+/* Polished ruby-red metal */
+
+::-webkit-scrollbar-thumb {
+    background:
+        linear-gradient(
+            90deg,
+            #00000066,
+            transparent 25%,
+            #ffffff44 48%,
+            transparent 70%,
+            #00000066
+        ),
+        repeating-linear-gradient(
+            45deg,
+            #450008 0px,
+            #850015 4px,
+            #c40024 8px,
+            #ff2448 11px,
+            #ff9aab 13px,
+            #fff0f2 14px,
+            #e31837 16px,
+            #950019 22px,
+            #450008 28.284px
+        ) !important;
+
+    border-radius: 10px;
+
+    box-shadow:
+        inset 2px 0 3px #ffffff55,
+        inset -2px 0 3px #00000088;
+
+    animation: metallic-scroll 4s linear infinite;
 }
+
+/* Festive metallic hover */
+
+::-webkit-scrollbar-thumb:hover {
+    background:
+        linear-gradient(
+            90deg,
+            #00000066,
+            transparent 25%,
+            #ffffff44 48%,
+            transparent 70%,
+            #00000066
+        ),
+        repeating-linear-gradient(
+            45deg,
+            #750010 0px,
+            #e3213c 5px,
+            #ff8591 8px,
+            #970013 10px,
+            #929ba4 10px,
+            #ffffff 13px,
+            #b6c0c8 17px,
+            #07512b 17px,
+            #20b568 21px,
+            #93efb6 23px,
+            #07512b 25px,
+            #b5bec6 25px,
+            #ffffff 27px,
+            #750010 28.284px
+        ) !important;
+}
+
+/* Moving metallic reflections */
+
+@keyframes metallic-scroll {
+    from {
+        background-position: 0 0, 0 0;
+    }
+
+    to {
+        background-position: 0 0, 0 40px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    ::-webkit-scrollbar-thumb {
+        animation: none;
+    }
+}
+
+
+
 
 
 .author__urls .icon-caixa {
