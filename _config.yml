@@ -20,33 +20,38 @@ author:
   bio: "Researcher"
   location: "World"
   links:
-    - label: "Substack"
-      icon: "icon-substack"
-      url: "https://substack.com/@macallonfood"
-    - label: "Bluesky"
-      icon: "fab fa-fw fa-bluesky"
-      url: "https://bsky.app/profile/diegommacall.bsky.social"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/max.kinetic/"
     - label: "DS Portfolio"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/diegomacall"
+    
     - label: "Hugging Face"
       icon: "icon-huggingface"
       url: "https://huggingface.co/NeuralTapas"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/diego-macall"
-    - label: "YouTube"
-      icon: "fab fa-fw fa-youtube"
-      url: "https://www.youtube.com/@TA-The.Atelier"
+
     - label: "ORCID"
       icon: "fab fa-fw fa-orcid"
       url: "https://orcid.org/0000-0002-9436-8740"
+
     - label: "la Caixa"
       icon: "icon-caixa"
       url: "https://becarios.fundacionlacaixa.org/ca/diego-macall--B005568"
+
+    - label: "Substack"
+      icon: "icon-substack"
+      url: "https://substack.com/@macallonfood"
+
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-bluesky"
+      url: "https://bsky.app/profile/diegommacall.bsky.social"
+  
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/diego-macall"
+
+    - label: "YouTube"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/@TA-The.Atelier"
+   
 
 plugins:
   - jekyll-include-cache
