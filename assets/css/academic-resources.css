@@ -1,124 +1,259 @@
 
-/* Academic Resources — Diego M. Macall */
+/* ==================================================
+   ACADEMIC RESOURCES — THE IVY LEAGUE INTELLECTUAL
+   Diego M. Macall
+   ================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap');
+
+
+/* ---------- Academic color palette ---------- */
+
+body:has(.academic-resources) {
+    --ar-burgundy: #781d32;
+    --ar-ivory: #efe9dd;
+    --ar-gold: #b49b68;
+    --ar-ink: #262626;
+    --ar-muted: #756f65;
+
+    background-color: var(--ar-ivory);
+    color: var(--ar-ink);
+}
+
+
+/* ---------- Main page title ---------- */
+
+body:has(.academic-resources) .page__title {
+    font-family: "Libre Baskerville", Georgia, serif;
+    font-size: clamp(1.9rem, 3vw, 2.6rem);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.035em;
+    color: var(--ar-burgundy);
+    margin-bottom: 1.5rem;
+}
+
+body:has(.academic-resources) .page__title::after {
+    content: "";
+    display: block;
+    width: 85px;
+    height: 3px;
+    margin-top: 1rem;
+    background-color: var(--ar-gold);
+}
+
+
+/* ---------- Main content ---------- */
 
 .academic-resources {
-    --ar-accent: #9e2738;
-    --ar-border: #b0b0b0;
-    --ar-muted: #777777;
+    font-family: "Source Serif 4", Georgia, serif;
+    color: var(--ar-ink);
+    line-height: 1.75;
 }
 
-/* Introduction */
+
+/* ---------- Introductory paragraph ---------- */
 
 .academic-resources .ar-intro {
-    margin-bottom: 2rem;
-    font-size: 0.95em;
-    line-height: 1.65;
-}
-
-/* Resource categories */
-
-.ar-section {
-    margin-bottom: 2.5rem;
-}
-
-.ar-section h2 {
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid var(--ar-border);
-    margin-bottom: 1rem;
-}
-
-/* Resource list */
-
-.ar-list {
-    display: grid;
-    gap: 1rem;
-}
-
-/* Individual resource cards */
-
-.ar-resource {
-    padding: 1.25rem 1.5rem;
-    border: 1px solid var(--ar-border);
-    border-left: 4px solid var(--ar-accent);
-    border-radius: 4px;
-    transition: box-shadow 0.2s ease;
-}
-
-.ar-resource:hover {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
-}
-
-/* Publication information */
-
-.ar-meta {
-    margin: 0 0 0.5rem;
-    font-size: 0.75em;
+    max-width: 70ch;
+    margin-bottom: 3rem;
+    font-size: 1.05em;
+    line-height: 1.75;
+    font-style: italic;
     color: var(--ar-muted);
 }
 
-/* Resource title */
 
-.ar-resource h3 {
-    margin: 0 0 0.6rem;
-    font-size: 1.2em;
-    line-height: 1.35;
+/* ---------- Resource categories ---------- */
+
+.academic-resources .ar-section {
+    margin-bottom: 3rem;
 }
 
-/* Resource description */
-
-.ar-description {
-    font-size: 0.9em;
-    line-height: 1.6;
-    margin-bottom: 1rem;
+.academic-resources .ar-section > h2 {
+    font-family: "Libre Baskerville", Georgia, serif;
+    font-weight: 700;
+    font-size: 1.5em;
+    color: var(--ar-burgundy);
+    border-bottom: 1px solid var(--ar-gold);
+    padding-bottom: 0.65rem;
+    margin-bottom: 1.5rem;
 }
 
-/* Download buttons */
 
-.ar-actions {
+/* ---------- Publication catalogue ---------- */
+
+.academic-resources .ar-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.academic-resources .ar-resource {
+    padding: 1.5rem 1rem 1.75rem;
+    border: none;
+    border-bottom: 1px solid rgba(180, 155, 104, 0.55);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    transition: background-color 0.25s ease;
+}
+
+.academic-resources .ar-resource:hover {
+    background-color: rgba(180, 155, 104, 0.06);
+}
+
+
+/* ---------- Publication metadata ---------- */
+
+.academic-resources .ar-meta {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.65em;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ar-muted);
+    margin: 0 0 0.8rem;
+}
+
+
+/* ---------- Publication titles ---------- */
+
+.academic-resources .ar-resource h3 {
+    font-family: "Libre Baskerville", Georgia, serif;
+    font-size: 1.3em;
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--ar-burgundy);
+    margin: 0 0 0.9rem;
+}
+
+
+/* ---------- Publication description ---------- */
+
+.academic-resources .ar-description {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1em;
+    line-height: 1.75;
+    max-width: 70ch;
+    margin-bottom: 1.3rem;
+    color: var(--ar-ink);
+}
+
+
+/* ---------- Publication download buttons ---------- */
+
+.academic-resources .ar-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6rem;
+    gap: 0.75rem;
     align-items: center;
 }
 
-.ar-download {
+.academic-resources .ar-download {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 0.9rem;
-    border-radius: 4px;
-    font-size: 0.8em;
+    gap: 0.6rem;
+    padding: 0.55rem 1.1rem;
+
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 0.85em;
     font-weight: 600;
+
+    color: var(--ar-burgundy) !important;
+    background-color: transparent;
+
+    border: 1px solid var(--ar-burgundy);
+    border-radius: 0;
     text-decoration: none !important;
-    transition: background-color 0.2s ease;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease;
 }
 
-.ar-primary {
-    background-color: #222222;
-    color: #ffffff !important;
-    border: 1px solid #222222;
+.academic-resources .ar-download:hover {
+    color: var(--ar-ivory) !important;
+    background-color: var(--ar-burgundy);
 }
 
-.ar-primary:hover {
-    background-color: var(--ar-accent);
-    border-color: var(--ar-accent);
-    color: #ffffff !important;
+.academic-resources .ar-download:focus-visible {
+    outline: 2px solid var(--ar-burgundy);
+    outline-offset: 4px;
 }
 
-.ar-unavailable {
-    font-size: 0.8em;
-    color: var(--ar-muted);
+.academic-resources .ar-unavailable {
     font-style: italic;
+    color: var(--ar-muted);
+    font-size: 0.85em;
 }
 
-/* Mobile responsiveness */
+
+/* ---------- Restrained academic scrollbar ---------- */
+
+html:has(.academic-resources),
+html:has(.academic-resources) * {
+    scrollbar-width: thin;
+    scrollbar-color: #781d32 #ede7db;
+}
+
+html:has(.academic-resources) ::-webkit-scrollbar {
+    width: 10px !important;
+    height: 10px !important;
+}
+
+html:has(.academic-resources) ::-webkit-scrollbar-track {
+    background: #ede7db !important;
+    border: none !important;
+}
+
+html:has(.academic-resources) ::-webkit-scrollbar-thumb {
+    background: #781d32 !important;
+    border: 2px solid #ede7db !important;
+    border-radius: 5px !important;
+    box-shadow: none !important;
+    animation: none !important;
+}
+
+html:has(.academic-resources) ::-webkit-scrollbar-thumb:hover {
+    background: #541322 !important;
+}
+
+
+/* ---------- Responsive design ---------- */
 
 @media (max-width: 600px) {
-    .ar-resource {
-        padding: 1rem;
+
+    body:has(.academic-resources) .page__title {
+        font-size: 1.8rem;
     }
 
-    .ar-resource h3 {
-        font-size: 1.1em;
+    .academic-resources .ar-intro {
+        font-size: 1em;
+        margin-bottom: 2rem;
     }
+
+    .academic-resources .ar-resource {
+        padding: 1rem 0 1.5rem;
+    }
+
+    .academic-resources .ar-resource h3 {
+        font-size: 1.15em;
+    }
+}
+
+/* Harmonize the navigation with the academic palette */
+
+body:has(.academic-resources) .masthead,
+body:has(.academic-resources) .greedy-nav {
+    background-color: var(--ar-ivory);
+}
+
+body:has(.academic-resources) .greedy-nav .visible-links a::before {
+    background-color: var(--ar-burgundy);
+}
+
+body:has(.academic-resources) .navicon,
+body:has(.academic-resources) .navicon::before,
+body:has(.academic-resources) .navicon::after {
+    background-color: var(--ar-burgundy);
 }
