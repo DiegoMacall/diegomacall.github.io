@@ -1,0 +1,124 @@
+
+/* Academic Resources — Diego M. Macall */
+
+.academic-resources {
+    --ar-accent: #9e2738;
+    --ar-border: #b0b0b0;
+    --ar-muted: #777777;
+}
+
+/* Introduction */
+
+.academic-resources .ar-intro {
+    margin-bottom: 2rem;
+    font-size: 0.95em;
+    line-height: 1.65;
+}
+
+/* Resource categories */
+
+.ar-section {
+    margin-bottom: 2.5rem;
+}
+
+.ar-section h2 {
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--ar-border);
+    margin-bottom: 1rem;
+}
+
+/* Resource list */
+
+.ar-list {
+    display: grid;
+    gap: 1rem;
+}
+
+/* Individual resource cards */
+
+.ar-resource {
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--ar-border);
+    border-left: 4px solid var(--ar-accent);
+    border-radius: 4px;
+    transition: box-shadow 0.2s ease;
+}
+
+.ar-resource:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+/* Publication information */
+
+.ar-meta {
+    margin: 0 0 0.5rem;
+    font-size: 0.75em;
+    color: var(--ar-muted);
+}
+
+/* Resource title */
+
+.ar-resource h3 {
+    margin: 0 0 0.6rem;
+    font-size: 1.2em;
+    line-height: 1.35;
+}
+
+/* Resource description */
+
+.ar-description {
+    font-size: 0.9em;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Download buttons */
+
+.ar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+}
+
+.ar-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease;
+}
+
+.ar-primary {
+    background-color: #222222;
+    color: #ffffff !important;
+    border: 1px solid #222222;
+}
+
+.ar-primary:hover {
+    background-color: var(--ar-accent);
+    border-color: var(--ar-accent);
+    color: #ffffff !important;
+}
+
+.ar-unavailable {
+    font-size: 0.8em;
+    color: var(--ar-muted);
+    font-style: italic;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    .ar-resource {
+        padding: 1rem;
+    }
+
+    .ar-resource h3 {
+        font-size: 1.1em;
+    }
+}

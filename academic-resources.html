@@ -1,0 +1,77 @@
+---
+layout: single
+title: "Academic Resources"
+author_profile: true
+permalink: /academic-resources/
+share: false
+comments: false
+---
+
+<link rel="stylesheet"
+      href="{{ '/assets/css/academic-resources.css' | relative_url }}">
+
+<div class="academic-resources">
+
+  <p class="ar-intro">
+    A collection of teaching notes, briefs, and practical guidance
+    for students and early-career researchers navigating academic life.
+    These resources reflect my interests in economics, research
+    methods, data science, and scholarly communication.
+  </p>
+
+  {% assign resources = site.data.academic_resources | sort: "date" | reverse %}
+  {% assign categories = resources | group_by: "category" %}
+
+  {% for category in categories %}
+
+  <section class="ar-section">
+
+    <h2>{{ category.name }}</h2>
+
+    <div class="ar-list">
+
+      {% for resource in category.items %}
+
+      <article class="ar-resource">
+
+        <p class="ar-meta">
+          {{ resource.type }} &middot;
+          {{ resource.date | date: "%B %Y" }}
+        </p>
+
+        <h3>{{ resource.title }}</h3>
+
+        <p class="ar-description">
+          {{ resource.description }}
+        </p>
+
+        {% assign pdf_file = site.static_files | where: "path", resource.pdf | first %}
+
+        <div class="ar-actions">
+
+          {% if pdf_file %}
+          <a class="ar-download ar-primary"
+             href="{{ resource.pdf | relative_url }}"
+             target="_blank" rel="noopener">
+            <i class="fas fa-file-pdf"></i>
+            Read PDF
+          </a>
+          {% else %}
+          <span class="ar-unavailable">
+            Download forthcoming
+          </span>
+          {% endif %}
+
+        </div>
+
+      </article>
+
+      {% endfor %}
+
+    </div>
+
+  </section>
+
+  {% endfor %}
+
+</div>
